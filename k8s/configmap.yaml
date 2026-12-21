@@ -1,0 +1,29 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: netpulse-config
+data:
+  targets.json: |
+    {
+      "scrape_interval_seconds": 15,
+      "targets": [
+        {
+          "name": "github-https",
+          "type": "http",
+          "url": "https://github.com",
+          "timeout": 5
+        },
+        {
+          "name": "google-dns",
+          "type": "dns",
+          "host": "google.com"
+        },
+        {
+          "name": "cloudflare-tcp-53",
+          "type": "tcp",
+          "host": "1.1.1.1",
+          "port": 53,
+          "timeout": 3
+        }
+      ]
+    }

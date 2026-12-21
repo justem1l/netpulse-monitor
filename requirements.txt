@@ -1,0 +1,4 @@
+requests==2.32.3
+prometheus-client==0.21.0
+pytest==8.3.4
+flake8==7.1.1
